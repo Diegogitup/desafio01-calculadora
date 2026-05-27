@@ -1,70 +1,141 @@
-# Getting Started with Create React App
+# 🔢 CALCULADORA
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  Aplicação de calculadora desenvolvida com React, javascript e CSS focada em lógica de programação, manipulação de estados, responsividade e boas práticas de desenvolvimento front-end.
+</p>
 
-## Available Scripts
+<p align="center">
+  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-funcionalidades">Funcionalidades</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Diegogitup?tab=repositories" target="_blank">Portfólio</a>
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Tecnologias
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Este projeto foi desenvolvido utilizando tecnologias fundamentais do front-end:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- <span style="color:#4ea8de"><strong>HTML5</strong></span> → Estrutura semântica e organização do conteúdo  
+- <span style="color:#4ea8de"><strong>CSS3</strong></span> → Estilização avançada e responsividade  
+- <span style="color:#4ea8de"><strong>React.js</strong></span> → Construção da interface baseada em componentes  
+- <span style="color:#4ea8de"><strong>React Hooks</strong></span> → Gerenciamento de estado com useState
+- <span style="color:#4ea8de"><strong>Styled Components</strong></span> → Estilização dinâmica e componentizada 
+- <span style="color:#4ea8de"><strong>JavaScript ES6+</strong></span> → Lógica da aplicação e manipulação de estados
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 💻 Projeto
 
-### `npm run build`
+Este projeto consiste no desenvolvimento de uma calculadora funcional utilizando React, com o objetivo de praticar conceitos essenciais do desenvolvimento front-end moderno.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+A aplicação simula o comportamento de uma calculadora real, contendo:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Display principal
+- Mini display de operações
+- Operações matemáticas básicas
+- Controle de números decimais
+- Botão de apagar (backspace)
+- Tratamento de erros e validações
+- Interface responsiva
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+O projeto foi criado com foco em:
 
-### `npm run eject`
+- Componentização
+- Reutilização de código
+- Manipulação de estados
+- Organização de lógica
+- Experiência do usuário (UX)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ✨ Funcionalidades
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+✔️ Soma, subtração, multiplicação e divisão  
+✔️ Cálculo em tempo real  
+✔️ Display semelhante a calculadoras reais  
+✔️ Mini display mostrando operações  
+✔️ Suporte a números decimais  
+✔️ Botão de limpar e backspace  
+✔️ Tratamento de operações inválidas  
+✔️ Layout responsivo para mobile e desktop  
+✔️ Interface moderna e intuitiva  
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ✨ Funcionalidades
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+✔️ Layout totalmente responsivo (mobile e desktop)  
+✔️ Header fixo com adaptação para telas menores  
+✔️ Cards com efeito 3D e rotação (perspective)  
+✔️ Troca de imagens no hover (efeito dinâmico)  
+✔️ Botões com animação (`scale` + `gradient`)  
+✔️ Grid de conteúdos com interação visual  
+✔️ Uso de variáveis CSS para padronização  
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🎨 Layout
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+<p align="center">
+  🔗 Clique na imagem para visualizar o projeto em funcionamento
+</p>
 
-### Analyzing the Bundle Size
+<p align="center">
+  <a href="" target="_blank">  
+    <img alt="Preview do projeto HBO Max Clone" src="./src/assets/images/calculadora.JPG" width="70%">
+    
+  </a>
+</p>
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🧠 Aprendizados
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Durante o desenvolvimento deste projeto foram praticados conceitos importantes como:
 
-### Advanced Configuration
+- Manipulação de estados com useState
+- Renderização dinâmica no React
+- Atualização de interface em tempo real
+- Manipulação de strings e números
+- Eventos de clique
+- Componentização no React
+- Organização de projeto front-end
+- Boas práticas de desenvolvimento
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 📁 Estrutura do Projeto
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+📦 desafio01-calculadora  
+ ┣ 📂 public  
+ ┣ 📂 src  
+ ┃ ┣ 📂 components  
+ ┃ ┃ ┣ 📂 Button  
+ ┃ ┃ ┗ 📂 Input  
+ ┃ ┣ 📄 App.js  
+ ┃ ┣ 📄 global.js  
+ ┃ ┣ 📄 styles.js  
+ ┃ ┗ 📄 index.js  
+ ┣ 📄 package.json  
+ ┣ 📄 README.md  
+ ┗ 📄 .gitignore
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## ⚡ Como executar o projeto
+
+```bash
+# Clonar repositório
+git clone URL_DO_REPOSITORIO
+
+# Entrar na pasta
+cd desafio01-calculadora
+
+# Instalar dependências
+npm install
+
+# Executar projeto
+npm start
